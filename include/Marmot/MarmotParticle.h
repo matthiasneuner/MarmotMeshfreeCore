@@ -153,12 +153,12 @@ namespace Marmot::Meshfree {
                                           double        timeNew,
                                           double        dT ) const {};
 
-    virtual void computeDistributedExplicit( int           type,
-                                             int           boundaryFaceID,
-                                             const double* load,
-                                             double*       fExt,
-                                             double        timeNew,
-                                             double        dT ) const {};
+    virtual void computeDistributedLoadExplicit( int           type,
+                                                 int           boundaryFaceID,
+                                                 const double* load,
+                                                 double*       fExt,
+                                                 double        timeNew,
+                                                 double        dT ) const {};
 
     virtual void computeLumpedInertia( double* mLumped ) const { throw std::runtime_error( "Not implemented yet!" ); };
 
